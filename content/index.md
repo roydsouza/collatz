@@ -36,6 +36,7 @@ This vault follows the problem: what it is, what has been proved, what 2026 brou
 | **🧱 The wall** | Why every method stalls: the +1 carry versus halving, Conway's undecidable cousins | [[Open Problems/The Core Gap\|The Core Gap]] |
 | **🗣️ Coven's read** | Lilith (attacker's view), Serenity (the mathematics), Minerva (verification) | [[Coven Analysis/Coven Review 2026-12-05\|Coven Review 2026-12-05]] |
 | **🧪 Try it** | Experiments, code and pictures to play with | [[Explorations/Explorations\|Explorations]] |
+| **🧑‍🔬 Citizen Scientists** | Roy and Ton Kalker take on the conjecture. Profiles are satire. | [[Citizen Scientists/Citizen Scientists\|Citizen Scientists]] |
 | **📰 Updates** | A dated log of developments | [[News Log]] |
 | **📚 Sources** | Numbered sources, each marked by how it was checked | [[Sources]] |
 
@@ -63,4 +64,5 @@ This vault follows the problem: what it is, what has been proved, what 2026 brou
 [[About]] · [[Sources]] · Art by Serenity · Built by Galena, 2026-12-05.
 
 ## Update History
+- **2026-12-05:** Citizen Scientists section added (Roy and Ton Kalker). — Galena
 - **2026-12-05:** Vault created at Roy's request, open to the whole Coven. Banners and pictures by Serenity. Content from Galena's research and the Coven's discussion that day. — Galena
