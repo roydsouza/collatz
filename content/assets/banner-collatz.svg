@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400" role="img" aria-label="Collatz Dashboard Hero">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#131c2e"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.55"/>
+    </pattern>
+    <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    
+    <linearGradient id="orbitFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.01"/>
+    </linearGradient>
+    <linearGradient id="orbitStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="68%" stop-color="#fcd34d"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="400" fill="url(#bgGrad)"/>
+  <rect width="1600" height="400" fill="url(#grid)"/>
+
+  <circle cx="880" cy="120" r="220" fill="url(#glowGold)"/>
+  <circle cx="1375" cy="240" r="190" fill="url(#glowTeal)"/>
+
+  <!-- Left Title Block -->
+  <rect x="44" y="46" width="420" height="308" rx="14" fill="#111827" fill-opacity="0.72" stroke="#263449" stroke-width="1.2"/>
+  <text x="74" y="92" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#2dd4bf">CONJECTURE · 1937 – PRESENT</text>
+  <text x="72" y="168" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#f1f5f9" letter-spacing="-1">Collatz</text>
+  <text x="74" y="210" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#94a3b8">3n + 1: the simplest problem</text>
+  <text x="74" y="236" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#94a3b8">no one can solve</text>
+  <line x1="74" y1="264" x2="432" y2="264" stroke="#263449" stroke-width="1"/>
+  <text x="74" y="294" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#fcd34d">C(n) = n/2 (even) · 3n+1 (odd)</text>
+  <text x="74" y="322" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#64748b">n = 27 → peak 9,232 · 111 steps to 1</text>
+
+  <!-- Center Hailstone Orbit (n = 27) -->
+  <line x1="510" y1="342" x2="1145" y2="342" stroke="#263449" stroke-width="1"/>
+  <text x="510" y="42" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#94a3b8">HAILSTONE ORBIT · n = 27 (log₁₀ scale)</text>
+  <polygon points="510,342 510.0,240.9 515.7,206.9 521.4,228.1 527.2,194.2 532.9,215.4 538.6,236.7 544.3,202.7 550.0,223.9 555.8,190.0 561.5,211.3 567.2,177.4 572.9,198.7 578.6,164.9 584.4,186.2 590.1,152.4 595.8,173.7 601.5,194.9 607.3,161.2 613.0,182.4 618.7,203.7 624.4,169.9 630.1,191.1 635.9,157.4 641.6,178.6 647.3,199.9 653.0,166.1 658.7,187.3 664.5,153.6 670.2,174.8 675.9,141.1 681.6,162.4 687.3,183.6 693.1,149.9 698.8,171.1 704.5,137.4 710.2,158.6 715.9,124.9 721.7,146.2 727.4,112.5 733.1,133.7 738.8,155.0 744.5,121.3 750.3,142.5 756.0,163.8 761.7,185.0 767.4,151.3 773.2,172.6 778.9,138.8 784.6,160.1 790.3,126.4 796.0,147.6 801.8,168.9 807.5,135.1 813.2,156.4 818.9,122.7 824.6,143.9 830.4,165.2 836.1,131.5 841.8,152.7 847.5,119.0 853.2,140.3 859.0,106.6 864.7,127.8 870.4,94.1 876.1,115.4 881.8,81.7 887.6,102.9 893.3,69.3 899.0,90.5 904.7,111.8 910.5,133.0 916.2,99.3 921.9,120.6 927.6,86.9 933.3,108.1 939.1,74.4 944.8,95.7 950.5,62.0 956.2,83.3 961.9,104.5 967.7,125.8 973.4,147.0 979.1,113.3 984.8,134.6 990.5,155.8 996.3,122.1 1002.0,143.4 1007.7,164.6 1013.4,130.9 1019.1,152.2 1024.9,173.4 1030.6,194.7 1036.3,215.9 1042.0,182.1 1047.7,203.3 1053.5,224.6 1059.2,245.8 1064.9,211.7 1070.6,233.0 1076.4,199.0 1082.1,220.2 1087.8,186.4 1093.5,207.6 1099.2,228.9 1105.0,250.1 1110.7,271.4 1116.4,292.6 1122.1,257.0 1127.8,278.2 1133.6,299.5 1139.3,320.7 1145.0,342.0 1145,342" fill="url(#orbitFill)"/>
+  <polyline points="510.0,240.9 515.7,206.9 521.4,228.1 527.2,194.2 532.9,215.4 538.6,236.7 544.3,202.7 550.0,223.9 555.8,190.0 561.5,211.3 567.2,177.4 572.9,198.7 578.6,164.9 584.4,186.2 590.1,152.4 595.8,173.7 601.5,194.9 607.3,161.2 613.0,182.4 618.7,203.7 624.4,169.9 630.1,191.1 635.9,157.4 641.6,178.6 647.3,199.9 653.0,166.1 658.7,187.3 664.5,153.6 670.2,174.8 675.9,141.1 681.6,162.4 687.3,183.6 693.1,149.9 698.8,171.1 704.5,137.4 710.2,158.6 715.9,124.9 721.7,146.2 727.4,112.5 733.1,133.7 738.8,155.0 744.5,121.3 750.3,142.5 756.0,163.8 761.7,185.0 767.4,151.3 773.2,172.6 778.9,138.8 784.6,160.1 790.3,126.4 796.0,147.6 801.8,168.9 807.5,135.1 813.2,156.4 818.9,122.7 824.6,143.9 830.4,165.2 836.1,131.5 841.8,152.7 847.5,119.0 853.2,140.3 859.0,106.6 864.7,127.8 870.4,94.1 876.1,115.4 881.8,81.7 887.6,102.9 893.3,69.3 899.0,90.5 904.7,111.8 910.5,133.0 916.2,99.3 921.9,120.6 927.6,86.9 933.3,108.1 939.1,74.4 944.8,95.7 950.5,62.0 956.2,83.3 961.9,104.5 967.7,125.8 973.4,147.0 979.1,113.3 984.8,134.6 990.5,155.8 996.3,122.1 1002.0,143.4 1007.7,164.6 1013.4,130.9 1019.1,152.2 1024.9,173.4 1030.6,194.7 1036.3,215.9 1042.0,182.1 1047.7,203.3 1053.5,224.6 1059.2,245.8 1064.9,211.7 1070.6,233.0 1076.4,199.0 1082.1,220.2 1087.8,186.4 1093.5,207.6 1099.2,228.9 1105.0,250.1 1110.7,271.4 1116.4,292.6 1122.1,257.0 1127.8,278.2 1133.6,299.5 1139.3,320.7 1145.0,342.0" fill="none" stroke="url(#orbitStroke)" stroke-width="2.6" stroke-linejoin="round"/>
+  <circle cx="510.0" cy="240.9" r="4.5" fill="#2dd4bf"/>
+  <text x="510.0" y="258.9" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#2dd4bf">n=27</text>
+  <circle cx="950.5" cy="62.0" r="5.5" fill="#fcd34d" stroke="#0b101b" stroke-width="1.5"/>
+  <text x="950.5" y="50.0" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#fcd34d">peak 9,232 (step 77)</text>
+  <circle cx="1145.0" cy="342.0" r="4.5" fill="#fb7185"/>
+  <text x="1141.0" y="332.0" text-anchor="end" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#fb7185">1 (step 111)</text>
+
+  <!-- Right Reverse Collatz Tree (depth 8) -->
+  <text x="1375" y="42" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#94a3b8">REVERSE TREE (DEPTH 8 → 1)</text>
+  <path d="M 1375.0 352.0 C 1375.0 335.0, 1375.0 335.0, 1375.0 318.0" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.55"/><path d="M 1375.0 318.0 C 1375.0 301.0, 1375.0 301.0, 1375.0 284.0" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.55"/><path d="M 1375.0 284.0 C 1375.0 267.0, 1375.0 267.0, 1375.0 250.0" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.55"/><path d="M 1375.0 250.0 C 1375.0 233.0, 1375.0 233.0, 1375.0 216.0" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.55"/><path d="M 1375.0 216.0 C 1375.0 199.0, 1280.0 199.0, 1280.0 182.0" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.55"/><path d="M 1375.0 216.0 C 1375.0 199.0, 1470.0 199.0, 1470.0 182.0" fill="none" stroke="#f59e0b" stroke-width="1.5" opacity="0.75"/><path d="M 1280.0 182.0 C 1280.0 165.0, 1280.0 165.0, 1280.0 148.0" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.55"/><path d="M 1470.0 182.0 C 1470.0 165.0, 1470.0 165.0, 1470.0 148.0" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.55"/><path d="M 1280.0 148.0 C 1280.0 131.0, 1232.5 131.0, 1232.5 114.0" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.55"/><path d="M 1280.0 148.0 C 1280.0 131.0, 1327.5 131.0, 1327.5 114.0" fill="none" stroke="#f59e0b" stroke-width="1.5" opacity="0.75"/><path d="M 1470.0 148.0 C 1470.0 131.0, 1422.5 131.0, 1422.5 114.0" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.55"/><path d="M 1470.0 148.0 C 1470.0 131.0, 1517.5 131.0, 1517.5 114.0" fill="none" stroke="#f59e0b" stroke-width="1.5" opacity="0.75"/><path d="M 1232.5 114.0 C 1232.5 97.0, 1232.5 97.0, 1232.5 80.0" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.55"/><path d="M 1327.5 114.0 C 1327.5 97.0, 1327.5 97.0, 1327.5 80.0" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.55"/><path d="M 1422.5 114.0 C 1422.5 97.0, 1422.5 97.0, 1422.5 80.0" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.55"/><path d="M 1517.5 114.0 C 1517.5 97.0, 1517.5 97.0, 1517.5 80.0" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.55"/><circle cx="1375.0" cy="352.0" r="4.5" fill="#fcd34d" opacity="0.9"/><text x="1375.0" y="366.0" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#94a3b8">1</text><circle cx="1375.0" cy="318.0" r="3.0" fill="#2dd4bf" opacity="0.9"/><text x="1375.0" y="311.0" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#94a3b8">2</text><circle cx="1375.0" cy="284.0" r="3.0" fill="#2dd4bf" opacity="0.9"/><text x="1375.0" y="277.0" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#94a3b8">4</text><circle cx="1375.0" cy="250.0" r="3.0" fill="#2dd4bf" opacity="0.9"/><text x="1375.0" y="243.0" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#94a3b8">8</text><circle cx="1375.0" cy="216.0" r="2.0" fill="#2dd4bf" opacity="0.9"/><circle cx="1280.0" cy="182.0" r="2.0" fill="#2dd4bf" opacity="0.9"/><circle cx="1280.0" cy="148.0" r="2.0" fill="#2dd4bf" opacity="0.9"/><circle cx="1232.5" cy="114.0" r="2.0" fill="#2dd4bf" opacity="0.9"/><circle cx="1232.5" cy="80.0" r="2.0" fill="#2dd4bf" opacity="0.9"/><circle cx="1327.5" cy="114.0" r="2.0" fill="#f59e0b" opacity="0.9"/><text x="1327.5" y="107.0" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#94a3b8">21</text><circle cx="1327.5" cy="80.0" r="2.0" fill="#2dd4bf" opacity="0.9"/><circle cx="1470.0" cy="182.0" r="2.0" fill="#f59e0b" opacity="0.9"/><text x="1470.0" y="175.0" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#94a3b8">5</text><circle cx="1470.0" cy="148.0" r="2.0" fill="#2dd4bf" opacity="0.9"/><text x="1470.0" y="141.0" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#94a3b8">10</text><circle cx="1422.5" cy="114.0" r="2.0" fill="#2dd4bf" opacity="0.9"/><text x="1422.5" y="107.0" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#94a3b8">20</text><circle cx="1422.5" cy="80.0" r="2.0" fill="#2dd4bf" opacity="0.9"/><text x="1422.5" y="73.0" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#94a3b8">40</text><circle cx="1517.5" cy="114.0" r="2.0" fill="#f59e0b" opacity="0.9"/><circle cx="1517.5" cy="80.0" r="2.0" fill="#2dd4bf" opacity="0.9"/>
+</svg>

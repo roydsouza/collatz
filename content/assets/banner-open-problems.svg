@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400" role="img" aria-label="Collatz Open Problems Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#131c2e"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.55"/>
+    </pattern>
+    <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowTeal" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    
+  </defs>
+  <rect width="1600" height="400" fill="url(#bgGrad)"/>
+  <rect width="1600" height="400" fill="url(#grid)"/>
+
+  <circle cx="420" cy="230" r="240" fill="url(#glowGold)"/>
+  <circle cx="1180" cy="230" r="240" fill="url(#glowTeal)"/>
+  <text x="56" y="54" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#fb7185">OPEN PROBLEMS &amp; OBSTRUCTIONS</text>
+  <text x="56" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="800" fill="#f1f5f9">The Arithmetic–Multiplicative Gap</text>
+
+  <!-- Left panel: +1 carry vs 2-adic descent -->
+  <rect x="56" y="136" width="710" height="220" rx="14" fill="#162032" stroke="#263449" stroke-width="1.4"/>
+  <text x="86" y="176" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#fcd34d">WHY 3n + 1 RESISTS STRUCTURE</text>
+  <rect x="86" y="198" width="240" height="68" rx="10" fill="#111827" stroke="#f59e0b" stroke-width="1.4"/>
+  <text x="206" y="226" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#fcd34d">+1 Carry</text>
+  <text x="206" y="248" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">base-2 bit scramble</text>
+
+  <text x="411" y="238" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="24" fill="#fb7185">≠</text>
+  <text x="411" y="262" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b">no known invariant</text>
+
+  <rect x="496" y="198" width="240" height="68" rx="10" fill="#111827" stroke="#2dd4bf" stroke-width="1.4"/>
+  <text x="616" y="226" text-anchor="middle" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#2dd4bf">v₂ Descent</text>
+  <text x="616" y="248" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">2-adic valuation</text>
+
+  <text x="86" y="314" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#94a3b8">No invariant cleanly couples additive carries in 3n+1 to factors of 2</text>
+  <text x="86" y="336" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#94a3b8">across every single orbit (sparse outliers survive density proofs).</text>
+
+  <!-- Right panel: Conway FRACTRAN & Undecidability -->
+  <rect x="814" y="136" width="730" height="220" rx="14" fill="#162032" stroke="#263449" stroke-width="1.4"/>
+  <text x="844" y="176" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="14" fill="#fb7185">CONWAY'S FRACTRAN &amp; UNDECIDABILITY</text>
+  <text x="844" y="218" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="16" fill="#f1f5f9">g(n) = aᵢn + bᵢ  (mod P)  →  Turing-complete</text>
+  <text x="844" y="256" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">Conway (1972) proved generalized Collatz-type maps</text>
+  <text x="844" y="280" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#94a3b8">encode arbitrary computation — halting is undecidable.</text>
+  <text x="844" y="324" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#64748b">Open question: does 3n + 1 itself sit inside a decidable island, or independent of ZFC?</text>
+</svg>
