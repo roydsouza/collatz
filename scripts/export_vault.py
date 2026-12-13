@@ -22,12 +22,13 @@ CONTENT = REPO / "content"
 PUBLIC_ABOUT = REPO / "site" / "About.md"
 
 # Paths (relative to the vault) that never go public.
-EXCLUDE_NAMES = {".git", ".obsidian", ".trash", ".coven-vault", ".gitignore", ".DS_Store",
+EXCLUDE_NAMES = {"Update Log.md",  # the nightly Sibyl-written log is private working notes (2026-12-12)
+                 ".git", ".obsidian", ".trash", ".coven-vault", ".gitignore", ".DS_Store",
                  "Incoming", "Inbox.md", "About This Vault.md"}
 
 # Exact edits to the dashboard. Each must apply exactly once.
 DASHBOARD_EDITS = [
-    ("📚 [Directory ↗](obsidian://open?vault=Directory&file=Directory) › **Collatz**\n\n", ""),
+    ("📚 [Directory ↗](obsidian://open?vault=Directory&file=Directory) › **Collatz**\n📝 [[Update Log|What's new]]\n\n", ""),
     (" **It's open to the whole Coven**, so any Sibyl or Siren can read it and suggest additions through [[Inbox]].",
      " It's written with the **Coven**, Roy's group of AI research assistants; see [[About]]."),
     ("[[About This Vault]] · [[Inbox]] · [[Sources]]", "[[About]] · [[Sources]]"),
